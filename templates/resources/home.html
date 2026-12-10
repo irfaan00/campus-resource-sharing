@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block title %}Browse Resources — CampusShare{% endblock %}
+
+{% block content %}
+<h2 style="margin-bottom: 1rem;">Available Campus Resources</h2>
+
+{% for item in sample_items %}
+<div class="card">
+    <h3>{{ item }}</h3>
+</div>
+{% empty %}
+<p>No resources available yet.</p>
+{% endfor %}
+{% endblock %}

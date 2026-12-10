@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}CampusShare — Campus Resource Platform{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/main.css' %}">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="{% url 'resource_list' %}" class="brand">CampusShare</a>
+            <ul class="nav-links">
+                <li><a href="{% url 'resource_list' %}">Browse Resources</a></li>
+                <li><a href="#">My Requests</a></li>
+                <li><a href="#">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        &copy; 2026 CampusShare — Student Resource Sharing Platform
+    </footer>
+</body>
+
+</html>
